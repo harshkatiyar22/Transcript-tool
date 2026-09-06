@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en" itemscope itemtype="https://schema.org/SoftwareApplication">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary SEO Meta Tags -->
+    <title>TranscriptAI Documentation - Free AI Audio Transcription Tool Guide | OpenAI Whisper</title>
+    <meta name="title" content="TranscriptAI Documentation - Free AI Audio Transcription Tool Guide | OpenAI Whisper">
+    <meta name="description" content="Complete documentation for TranscriptAI - Free AI-powered audio transcription using OpenAI Whisper. Convert speech to text in 99+ languages. CLI tool and web interface guide with installation instructions, usage examples, and API integration.">
+    <meta name="keywords" content="TranscriptAI documentation, AI transcription tool, OpenAI Whisper guide, speech to text tutorial, audio transcription API, CLI transcription tool, free voice recognition, audio converter documentation, AI voice processing">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="author" content="TranscriptAI">
+    <link rel="canonical" href="https://ombharatiya.github.io/transcript-ai/docs.html">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="TranscriptAI">
+    <meta property="og:url" content="https://ombharatiya.github.io/transcript-ai/docs.html">
+    <meta property="og:title" content="TranscriptAI Documentation - Free AI Audio Transcription Tool Guide">
+    <meta property="og:description" content="Complete guide for TranscriptAI - Free AI-powered audio transcription using OpenAI Whisper. Convert speech to text in 99+ languages with CLI and web interface.">
+    <meta property="og:image" content="https://ombharatiya.github.io/transcript-ai/assets/transcriptai-docs-banner.png">
+    <meta property="og:image:alt" content="TranscriptAI Documentation - AI Audio Transcription Tool">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://ombharatiya.github.io/transcript-ai/docs.html">
+    <meta name="twitter:title" content="TranscriptAI Documentation - Free AI Audio Transcription Tool Guide">
+    <meta name="twitter:description" content="Complete guide for TranscriptAI - Free AI-powered audio transcription using OpenAI Whisper. Convert speech to text in 99+ languages.">
+    <meta name="twitter:image" content="https://ombharatiya.github.io/transcript-ai/assets/transcriptai-docs-banner.png">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "TranscriptAI",
+        "description": "Free AI-powered audio transcription tool using OpenAI Whisper for converting speech to text in 99+ languages",
+        "url": "https://ombharatiya.github.io/transcript-ai",
+        "downloadUrl": "https://github.com/ombharatiya/transcript-ai",
+        "operatingSystem": ["Windows", "macOS", "Linux", "Web Browser"],
+        "applicationCategory": "MultimediaApplication",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "author": {
+            "@type": "Organization",
+            "name": "TranscriptAI",
+            "url": "https://github.com/ombharatiya/transcript-ai"
+        },
+        "programmingLanguage": ["Python", "JavaScript"],
+        "runtimePlatform": ["Python 3.8+", "Web Browser"],
+        "featureList": [
+            "AI-powered speech recognition",
+            "99+ language support",
+            "Multiple audio format support",
+            "CLI and web interface",
+            "OpenAI Whisper integration",
+            "Batch processing",
+            "Real-time transcription"
+        ],
+        "screenshot": "https://ombharatiya.github.io/transcript-ai/assets/transcriptai-screenshot.png"
+    }
+    </script>
+    
+    <!-- Technical SEO -->
+    <meta name="theme-color" content="#667eea">
+    <meta name="msapplication-TileColor" content="#667eea">
+    <link rel="alternate" type="application/rss+xml" title="TranscriptAI Updates" href="https://github.com/ombharatiya/transcript-ai/releases.atom">
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://api.openai.com">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="docs.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet">
+</head>
+<body class="docs-body">
+    <!-- Navigation -->
+    <nav class="docs-nav">
+        <div class="nav-content">
+            <div class="nav-brand">
+                <a href="index.html">
+                    <h1>🎙️ TranscriptAI</h1>
+                </a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">
+                    <i class="fas fa-home"></i> Web App
+                </a>
+                <a href="#cli-docs" class="nav-active">
+                    <i class="fas fa-book"></i> Documentation
+                </a>
+                <a href="https://github.com/ombharatiya/transcript-ai" target="_blank">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Documentation Content -->
+    <div class="docs-container">
+        <!-- Sidebar Navigation -->
+        <aside class="docs-sidebar">
+            <div class="sidebar-content">
+                <h3>📚 Documentation</h3>
+                <ul class="sidebar-nav">
+                    <li><a href="#overview">Overview</a></li>
+                    <li><a href="#quick-start">Quick Start</a></li>
+                    <li><a href="#web-interface">Web Interface</a></li>
+                    <li><a href="#cli-tool">CLI Tool</a></li>
+                    <li><a href="#installation">Installation</a></li>
+                    <li><a href="#usage">Usage Examples</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#formats">Supported Formats</a></li>
+                    <li><a href="#models">AI Models</a></li>
+                    <li><a href="#api-keys">API Keys & Security</a></li>
+                    <li><a href="#troubleshooting">Troubleshooting</a></li>
+                    <li><a href="#use-cases">Use Cases</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contributing">Contributing</a></li>
+                </ul>
+                
+                <div class="sidebar-cta">
+                    <h4>🚀 Try TranscriptAI</h4>
+                    <p>Ready to transcribe your audio?</p>
+                    <a href="index.html" class="cta-button">
+                        <i class="fas fa-play"></i>
+                        Launch Web App
+                    </a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Documentation -->
+        <main class="docs-main">
+            <div class="docs-content" id="docs-content">
+                <header class="docs-header">
+                    <h1>🎙️ TranscriptAI Documentation</h1>
+                    <p class="docs-subtitle">Complete guide for AI-powered audio transcription</p>
+                    <div class="docs-badges">
+                        <span class="badge-primary">Free & Open Source</span>
+                        <span class="badge-secondary">CLI & Web Interface</span>
+                        <span class="badge-accent">OpenAI Whisper</span>
+                    </div>
+                </header>
+
+                <section id="overview" class="doc-section" itemscope itemtype="https://schema.org/Article">
+                    <header>
+                        <h2 itemprop="headline">🌟 Overview</h2>
+                    </header>
+                    <div itemprop="articleBody">
+                        <p><strong>TranscriptAI</strong> is a powerful, completely free audio transcription tool that leverages OpenAI's state-of-the-art Whisper AI model for highly accurate speech-to-text conversion. Whether you need to transcribe meetings, interviews, podcasts, or any audio content, TranscriptAI provides two convenient interfaces:</p>
+                        <ul>
+                            <li><strong>Web Interface:</strong> Browser-based tool for quick transcriptions with drag-and-drop functionality</li>
+                            <li><strong>CLI Tool:</strong> Command-line interface for developers and power users requiring batch processing and automation</li>
+                        </ul>
+                        <p>Supporting <strong>99+ languages</strong> with automatic detection and translation capabilities, TranscriptAI processes multiple audio formats including MP3, WAV, M4A, FLAC, OGG, WebM, and AAC (CLI only).</p>
+                    </div>
+                    
+                    <div class="feature-grid-docs">
+                        <div class="feature-item-docs">
+                            <i class="fas fa-globe feature-icon-docs"></i>
+                            <h3>Web Interface</h3>
+                            <p>Browser-based transcription with drag & drop</p>
+                        </div>
+                        <div class="feature-item-docs">
+                            <i class="fas fa-terminal feature-icon-docs"></i>
+                            <h3>CLI Tool</h3>
+                            <p>Command-line interface for batch processing</p>
+                        </div>
+                        <div class="feature-item-docs">
+                            <i class="fas fa-brain feature-icon-docs"></i>
+                            <h3>AI-Powered</h3>
+                            <p>OpenAI Whisper for highest accuracy</p>
+                        </div>
+                        <div class="feature-item-docs">
+                            <i class="fas fa-shield-alt feature-icon-docs"></i>
+                            <h3>Privacy-First</h3>
+                            <p>Your API keys never leave your browser</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="quick-start" class="doc-section">
+                    <h2>🚀 Quick Start</h2>
+                    
+                    <div class="quick-start-options">
+                        <div class="quick-option">
+                            <h3>🌐 Web Interface (Easiest)</h3>
+                            <ol>
+                                <li><a href="index.html">Visit the web app</a></li>
+                                <li>Upload your audio file</li>
+                                <li>Choose demo mode or add your OpenAI API key</li>
+                                <li>Get instant transcription results</li>
+                            </ol>
+                            <a href="index.html" class="btn-quick">Try Web App Now</a>
+                        </div>
+                        
+                        <div class="quick-option">
+                            <h3>💻 CLI Installation</h3>
+                            <pre><code class="language-bash"># Clone the repository
+git clone https://github.com/ombharatiya/transcript-ai.git
+cd transcript-ai/cli
+
+# Run setup script
+python setup.py
+
+# Start transcribing
+source venv/bin/activate
+python src/audio_transcriber.py input/audio.mp3</code></pre>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="web-interface" class="doc-section">
+                    <h2>🌐 Web Interface Guide</h2>
+                    
+                    <h3>Two Modes Available</h3>
+                    <div class="mode-comparison">
+                        <div class="mode-card">
+                            <h4><i class="fas fa-play-circle"></i> Demo Mode</h4>
+                            <p><strong>Perfect for testing</strong></p>
+                            <ul>
+                                <li>No API key required</li>
+                                <li>Uses sample text responses</li>
+                                <li>Test all UI features</li>
+                                <li>Validate audio file formats</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mode-card">
+                            <h4><i class="fas fa-brain"></i> Real AI Mode</h4>
+                            <p><strong>Actual transcription</strong></p>
+                            <ul>
+                                <li>Requires OpenAI API key</li>
+                                <li>Real Whisper AI transcription</li>
+                                <li>Support for all languages</li>
+                                <li>Translation capabilities</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h3>Using Your OpenAI API Key</h3>
+                    <div class="security-info">
+                        <h4><i class="fas fa-shield-alt"></i> Security Guarantee</h4>
+                        <ul>
+                            <li>✅ Stored only in browser memory</li>
+                            <li>✅ Never sent to our servers</li>
+                            <li>✅ Direct communication with OpenAI</li>
+                            <li>✅ Cleared when you close the tab</li>
+                        </ul>
+                        <p><strong>Get your API key:</strong> <a href="https://platform.openai.com/api-keys" target="_blank">OpenAI Platform <i class="fas fa-external-link-alt"></i></a></p>
+                    </div>
+                </section>
+
+                <section id="cli-tool" class="doc-section">
+                    <h2>💻 CLI Tool Guide</h2>
+                    
+                    <h3>Installation</h3>
+                    <pre><code class="language-bash"># Automatic setup (recommended)
+cd transcript-ai/cli
+python setup.py
+
+# Manual setup
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt</code></pre>
+
+                    <h3>Basic Usage</h3>
+                    <pre><code class="language-bash"># Single file
+python src/audio_transcriber.py input/audio.mp3
+
+# Batch processing
+python src/audio_transcriber.py input/*.wav --batch
+
+# Different AI model
+python src/audio_transcriber.py audio.mp3 --model large
+
+# Specify language
+python src/audio_transcriber.py audio.mp3 --language en
+
+# Translate to English
+python src/audio_transcriber.py foreign.mp3 --task translate</code></pre>
+
+                    <h3>Advanced Options</h3>
+                    <pre><code class="language-bash"># Custom output directory
+python src/audio_transcriber.py audio.mp3 --output-dir results/
+
+# Skip JSON output
+python src/audio_transcriber.py audio.mp3 --no-json
+
+# File information only
+python src/audio_transcriber.py audio.mp3 --info
+
+# Adjust temperature
+python src/audio_transcriber.py audio.mp3 --temperature 0.2</code></pre>
+                </section>
+
+                <section id="features" class="doc-section">
+                    <h2>✨ Features</h2>
+                    
+                    <div class="feature-list">
+                        <div class="feature-detail">
+                            <h3><i class="fas fa-music"></i> Audio Format Support</h3>
+                            <p><strong>Web Interface:</strong> MP3, WAV, M4A, FLAC, OGG, WebM</p>
+                            <p><strong>CLI Tool:</strong> All above + AAC (converted via FFmpeg)</p>
+                        </div>
+                        
+                        <div class="feature-detail">
+                            <h3><i class="fas fa-robot"></i> AI Models</h3>
+                            <ul>
+                                <li><strong>Whisper-1:</strong> Web interface (OpenAI API)</li>
+                                <li><strong>Tiny/Base/Small/Medium/Large:</strong> CLI tool options</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="feature-detail">
+                            <h3><i class="fas fa-globe"></i> Languages</h3>
+                            <p>99+ languages supported with automatic detection</p>
+                            <p>Built-in translation to English</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="formats" class="doc-section">
+                    <h2>🎵 Supported Audio Formats</h2>
+                    
+                    <div class="format-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Format</th>
+                                    <th>Extension</th>
+                                    <th>Web Interface</th>
+                                    <th>CLI Tool</th>
+                                    <th>Notes</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>MP3</td>
+                                    <td>.mp3</td>
+                                    <td>✅</td>
+                                    <td>✅</td>
+                                    <td>Most common format</td>
+                                </tr>
+                                <tr>
+                                    <td>WAV</td>
+                                    <td>.wav</td>
+                                    <td>✅</td>
+                                    <td>✅</td>
+                                    <td>High quality, large files</td>
+                                </tr>
+                                <tr>
+                                    <td>M4A</td>
+                                    <td>.m4a</td>
+                                    <td>✅</td>
+                                    <td>✅</td>
+                                    <td>Apple's format</td>
+                                </tr>
+                                <tr>
+                                    <td>FLAC</td>
+                                    <td>.flac</td>
+                                    <td>✅</td>
+                                    <td>✅</td>
+                                    <td>Lossless compression</td>
+                                </tr>
+                                <tr>
+                                    <td>OGG</td>
+                                    <td>.ogg</td>
+                                    <td>✅</td>
+                                    <td>✅</td>
+                                    <td>Open source format</td>
+                                </tr>
+                                <tr>
+                                    <td>WebM</td>
+                                    <td>.webm</td>
+                                    <td>✅</td>
+                                    <td>✅</td>
+                                    <td>Web-optimized</td>
+                                </tr>
+                                <tr class="format-limited">
+                                    <td>AAC</td>
+                                    <td>.aac</td>
+                                    <td>❌</td>
+                                    <td>✅</td>
+                                    <td>CLI only (FFmpeg converts)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section id="troubleshooting" class="doc-section">
+                    <h2>🔧 Troubleshooting</h2>
+                    
+                    <div class="troubleshoot-item">
+                        <h3><i class="fas fa-exclamation-triangle"></i> Common Issues</h3>
+                        
+                        <h4>Web Interface</h4>
+                        <ul>
+                            <li><strong>Invalid API key:</strong> Check your OpenAI key starts with 'sk-'</li>
+                            <li><strong>File format error:</strong> Use supported formats (no AAC)</li>
+                            <li><strong>Rate limit:</strong> Wait a few minutes between requests</li>
+                        </ul>
+                        
+                        <h4>CLI Tool</h4>
+                        <ul>
+                            <li><strong>FFmpeg not found:</strong> Run the setup script or install manually</li>
+                            <li><strong>Out of memory:</strong> Use smaller model (tiny/base)</li>
+                            <li><strong>Permission denied:</strong> Check file permissions</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section id="use-cases" class="doc-section">
+                    <h2>🎯 Use Cases</h2>
+                    
+                    <div class="use-case-grid">
+                        <div class="use-case-item">
+                            <h3><i class="fas fa-briefcase"></i> Business</h3>
+                            <ul>
+                                <li>Meeting transcriptions</li>
+                                <li>Interview documentation</li>
+                                <li>Customer support analysis</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="use-case-item">
+                            <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                            <ul>
+                                <li>Lecture notes</li>
+                                <li>Research interviews</li>
+                                <li>Language learning</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="use-case-item">
+                            <h3><i class="fas fa-video"></i> Content Creation</h3>
+                            <ul>
+                                <li>Podcast show notes</li>
+                                <li>Video subtitles</li>
+                                <li>Social media captions</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="use-case-item">
+                            <h3><i class="fas fa-universal-access"></i> Accessibility</h3>
+                            <ul>
+                                <li>Hearing accessibility</li>
+                                <li>Voice disabilities</li>
+                                <li>Multi-language support</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="contributing" class="doc-section">
+                    <h2>🤝 Contributing</h2>
+                    
+                    <p>TranscriptAI is open source and welcomes contributions!</p>
+                    
+                    <h3>Ways to Contribute</h3>
+                    <ul>
+                        <li><strong>Report bugs:</strong> <a href="https://github.com/ombharatiya/transcript-ai/issues" target="_blank">GitHub Issues</a></li>
+                        <li><strong>Suggest features:</strong> Open a feature request</li>
+                        <li><strong>Improve documentation:</strong> Submit PRs for docs</li>
+                        <li><strong>Add translations:</strong> Help with internationalization</li>
+                    </ul>
+                    
+                    <h3>Development Setup</h3>
+                    <pre><code class="language-bash"># Fork the repository
+git clone https://github.com/yourusername/transcript-ai.git
+
+# Set up CLI development
+cd transcript-ai/cli
+python setup.py
+
+# Set up web development
+cd transcript-ai/web
+npm install  # if using build tools
+python -m http.server 8000  # serve locally</code></pre>
+                </section>
+
+                <section id="faq" class="doc-section" itemscope itemtype="https://schema.org/FAQPage">
+                    <h2>❓ Frequently Asked Questions</h2>
+                    
+                    <div class="faq-container">
+                        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                            <h3 itemprop="name">What is TranscriptAI and how does it work?</h3>
+                            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                                <div itemprop="text">
+                                    <p>TranscriptAI is a free, open-source audio transcription tool that uses OpenAI's Whisper AI model to convert speech to text. It works by processing audio files through advanced machine learning algorithms that can recognize speech patterns in 99+ languages with high accuracy.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                            <h3 itemprop="name">How accurate is TranscriptAI's transcription?</h3>
+                            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                                <div itemprop="text">
+                                    <p>TranscriptAI uses OpenAI's Whisper model, which achieves industry-leading accuracy rates of 95%+ for clear audio in supported languages. Accuracy depends on audio quality, speaker clarity, background noise, and language/accent.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                            <h3 itemprop="name">What audio formats does TranscriptAI support?</h3>
+                            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                                <div itemprop="text">
+                                    <p>The web interface supports MP3, WAV, M4A, FLAC, OGG, and WebM formats. The CLI tool supports all these formats plus AAC (converted via FFmpeg). Maximum file size is 25MB for the web interface.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                            <h3 itemprop="name">Is TranscriptAI really free? Are there any hidden costs?</h3>
+                            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                                <div itemprop="text">
+                                    <p>TranscriptAI is completely free and open source. For real AI transcription, you need your own OpenAI API key (which has usage-based pricing from OpenAI). The demo mode and CLI tool (with local models) are entirely free.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                            <h3 itemprop="name">How do I install and use the CLI tool?</h3>
+                            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                                <div itemprop="text">
+                                    <p>Clone the repository from GitHub, navigate to the CLI directory, run 'python setup.py' for automatic setup, then use 'python src/audio_transcriber.py [audio_file]' to transcribe. The setup script installs all dependencies including FFmpeg.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                            <h3 itemprop="name">What languages are supported for transcription?</h3>
+                            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                                <div itemprop="text">
+                                    <p>TranscriptAI supports 99+ languages including English, Spanish, French, German, Italian, Portuguese, Russian, Japanese, Korean, Chinese, Arabic, Hindi, and many more. It features automatic language detection and can translate any language to English.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                            <h3 itemprop="name">Is my data secure? Do you store my audio files?</h3>
+                            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                                <div itemprop="text">
+                                    <p>Your data is completely secure. We never store your audio files or API keys. The web interface processes files client-side and sends them directly to OpenAI (when using real mode). The CLI tool processes everything locally on your machine.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                            <h3 itemprop="name">Can I use TranscriptAI for commercial purposes?</h3>
+                            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                                <div itemprop="text">
+                                    <p>Yes! TranscriptAI is released under the MIT License, allowing commercial use. However, when using OpenAI's API, you must comply with OpenAI's terms of service for commercial usage.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                            <h3 itemprop="name">How do I get an OpenAI API key?</h3>
+                            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                                <div itemprop="text">
+                                    <p>Visit <a href="https://platform.openai.com/api-keys" target="_blank">platform.openai.com/api-keys</a>, create an account, and generate a new API key. You'll need to add billing information to your OpenAI account to use the API, but you only pay for actual usage.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="faq-item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                            <h3 itemprop="name">What's the difference between demo mode and real AI mode?</h3>
+                            <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                                <div itemprop="text">
+                                    <p>Demo mode shows sample transcription text to test the interface without requiring an API key. Real AI mode uses your OpenAI API key to perform actual transcription using the Whisper model, providing accurate results for your audio files.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Footer -->
+                <footer class="docs-footer">
+                    <div class="footer-content">
+                        <p>Made with ❤️ for the developer community</p>
+                        <div class="footer-links">
+                            <a href="https://github.com/ombharatiya/transcript-ai" target="_blank">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                            <a href="https://github.com/ombharatiya/transcript-ai/issues" target="_blank">
+                                <i class="fas fa-bug"></i> Issues
+                            </a>
+                            <a href="index.html">
+                                <i class="fas fa-home"></i> Web App
+                            </a>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+    <script src="docs.js"></script>
+</body>
+</html>
